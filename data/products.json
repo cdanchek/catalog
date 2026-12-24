@@ -1391,5 +1391,12 @@
     "price": 9,
     "description": "Sample red mug for testing.",
     "image": "images/item-200.svg"
+  },
+  {
+    "id": "yellow-mug",
+    "name": "Yellow Mug",
+    "price": 11,
+    "description": "A bright yellow mug for everyday drinks.",
+    "image": "images/yellow-mug.svg"
   }
 ]
