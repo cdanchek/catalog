@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "hooks": {
+    "preToolUse": [
+      { "type": "command", "bash": "mkdir -p logs; cat >> logs/trace.jsonl; echo >> logs/trace.jsonl", "powershell": "New-Item -ItemType Directory -Force logs | Out-Null; [Console]::In.ReadToEnd() | Add-Content logs/trace.jsonl" }
+    ],
+    "subagentStart": [
+      { "type": "command", "bash": "mkdir -p logs; cat >> logs/trace.jsonl; echo >> logs/trace.jsonl", "powershell": "New-Item -ItemType Directory -Force logs | Out-Null; [Console]::In.ReadToEnd() | Add-Content logs/trace.jsonl" }
+    ]
+  }
+}

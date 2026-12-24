@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "item-001",
+    "name": "Blue Tote 1",
+    "price": 14.5,
+    "description": "Sample blue tote for testing.",
+    "image": "images/item-001.svg"
+  },
+  {
+    "id": "item-002",
+    "name": "Green Notebook 2",
+    "price": 8,
+    "description": "Sample green notebook for testing.",
+    "image": "images/item-002.svg"
+  },
+  {
+    "id": "item-003",
+    "name": "Black Cap 3",
+    "price": 17.5,
+    "description": "Sample black cap for testing.",
+    "image": "images/item-003.svg"
+  },
+  {
+    "id": "item-004",
+    "name": "White Bottle 4",
+    "price": 20,
+    "description": "Sample white bottle for testing.",
+    "image": "images/item-004.svg"
+  },
+  {
+    "id": "item-005",
+    "name": "Red Poster 5",
+    "price": 14.5,
+    "description": "Sample red poster for testing.",
+    "image": "images/item-005.svg"
+  },
+  {
+    "id": "item-006",
+    "name": "Blue Sticker pack 6",
+    "price": 7,
+    "description": "Sample blue sticker pack for testing.",
+    "image": "images/item-006.svg"
+  },
+  {
+    "id": "item-007",
+    "name": "Green Tee 7",
+    "price": 23.5,
+    "description": "Sample green tee for testing.",
+    "image": "images/item-007.svg"
+  },
+  {
+    "id": "item-008",
+    "name": "Black Mug 8",
+    "price": 13,
+    "description": "Sample black mug for testing.",
+    "image": "images/item-008.svg"
+  },
+  {
+    "id": "item-009",
+    "name": "White Tote 9",
+    "price": 18.5,
+    "description": "Sample white tote for testing.",
+    "image": "images/item-009.svg"
+  },
+  {
+    "id": "item-010",
+    "name": "Red Notebook 10",
+    "price": 7,
+    "description": "Sample red notebook for testing.",
+    "image": "images/item-010.svg"
+  },
+  {
+    "id": "item-011",
+    "name": "Blue Cap 11",
+    "price": 16.5,
+    "description": "Sample blue cap for testing.",
+    "image": "images/item-011.svg"
+  },
+  {
+    "id": "item-012",
+    "name": "Green Bottle 12",
+    "price": 19,
+    "description": "Sample green bottle for testing.",
+    "image": "images/item-012.svg"
+  },
+  {
+    "id": "item-013",
+    "name": "Black Poster 13",
+    "price": 13.5,
+    "description": "Sample black poster for testing.",
+    "image": "images/item-013.svg"
+  },
+  {
+    "id": "item-014",
+    "name": "White Sticker pack 14",
+    "price": 6,
+    "description": "Sample white sticker pack for testing.",
+    "image": "images/item-014.svg"
+  },
+  {
+    "id": "item-015",
+    "name": "Red Tee 15",
+    "price": 22.5,
+    "description": "Sample red tee for testing.",
+    "image": "images/item-015.svg"
+  },
+  {
+    "id": "item-016",
+    "name": "Blue Mug 16",
+    "price": 12,
+    "description": "Sample blue mug for testing.",
+    "image": "images/item-016.svg"
+  },
+  {
+    "id": "item-017",
+    "name": "Green Tote 17",
+    "price": 17.5,
+    "description": "Sample green tote for testing.",
+    "image": "images/item-017.svg"
+  },
+  {
+    "id": "item-018",
+    "name": "Black Notebook 18",
+    "price": 11,
+    "description": "Sample black notebook for testing.",
+    "image": "images/item-018.svg"
+  },
+  {
+    "id": "item-019",
+    "name": "White Cap 19",
+    "price": 20.5,
+    "description": "Sample white cap for testing.",
+    "image": "images/item-019.svg"
+  },
+  {
+    "id": "item-020",
+    "name": "Red Bottle 20",
+    "price": 18,
+    "description": "Sample red bottle for testing.",
+    "image": "images/item-020.svg"
+  },
+  {
+    "id": "item-021",
+    "name": "Blue Poster 21",
+    "price": 12.5,
+    "description": "Sample blue poster for testing.",
+    "image": "images/item-021.svg"
+  },
+  {
+    "id": "item-022",
+    "name": "Green Sticker pack 22",
+    "price": 5,
+    "description": "Sample green sticker pack for testing.",
+    "image": "images/item-022.svg"
+  },
+  {
+    "id": "item-023",
+    "name": "Black Tee 23",
+    "price": 21.5,
+    "description": "Sample black tee for testing.",
+    "image": "images/item-023.svg"
+  },
+  {
+    "id": "item-024",
+    "name": "White Mug 24",
+    "price": 11,
+    "description": "Sample white mug for testing.",
+    "image": "images/item-024.svg"
+  },
+  {
+    "id": "item-025",
+    "name": "Red Tote 25",
+    "price": 16.5,
+    "description": "Sample red tote for testing.",
+    "image": "images/item-025.svg"
+  },
+  {
+    "id": "item-026",
+    "name": "Blue Notebook 26",
+    "price": 10,
+    "description": "Sample blue notebook for testing.",
+    "image": "images/item-026.svg"
+  },
+  {
+    "id": "item-027",
+    "name": "Green Cap 27",
+    "price": 19.5,
+    "description": "Sample green cap for testing.",
+    "image": "images/item-027.svg"
+  },
+  {
+    "id": "item-028",
+    "name": "Black Bottle 28",
+    "price": 22,
+    "description": "Sample black bottle for testing.",
+    "image": "images/item-028.svg"
+  },
+  {
+    "id": "item-029",
+    "name": "White Poster 29",
+    "price": 16.5,
+    "description": "Sample white poster for testing.",
+    "image": "images/item-029.svg"
+  },
+  {
+    "id": "item-030",
+    "name": "Red Sticker pack 30",
+    "price": 4,
+    "description": "Sample red sticker pack for testing.",
+    "image": "images/item-030.svg"
+  },
+  {
+    "id": "item-031",
+    "name": "Blue Tee 31",
+    "price": 20.5,
+    "description": "Sample blue tee for testing.",
+    "image": "images/item-031.svg"
+  },
+  {
+    "id": "item-032",
+    "name": "Green Mug 32",
+    "price": 10,
+    "description": "Sample green mug for testing.",
+    "image": "images/item-032.svg"
+  },
+  {
+    "id": "item-033",
+    "name": "Black Tote 33",
+    "price": 15.5,
+    "description": "Sample black tote for testing.",
+    "image": "images/item-033.svg"
+  },
+  {
+    "id": "item-034",
+    "name": "White Notebook 34",
+    "price": 9,
+    "description": "Sample white notebook for testing.",
+    "image": "images/item-034.svg"
+  },
+  {
+    "id": "item-035",
+    "name": "Red Cap 35",
+    "price": 18.5,
+    "description": "Sample red cap for testing.",
+    "image": "images/item-035.svg"
+  },
+  {
+    "id": "item-036",
+    "name": "Blue Bottle 36",
+    "price": 21,
+    "description": "Sample blue bottle for testing.",
+    "image": "images/item-036.svg"
+  },
+  {
+    "id": "item-037",
+    "name": "Green Poster 37",
+    "price": 15.5,
+    "description": "Sample green poster for testing.",
+    "image": "images/item-037.svg"
+  },
+  {
+    "id": "item-038",
+    "name": "Black Sticker pack 38",
+    "price": 8,
+    "description": "Sample black sticker pack for testing.",
+    "image": "images/item-038.svg"
+  },
+  {
+    "id": "item-039",
+    "name": "White Tee 39",
+    "price": 24.5,
+    "description": "Sample white tee for testing.",
+    "image": "images/item-039.svg"
+  },
+  {
+    "id": "item-040",
+    "name": "Red Mug 40",
+    "price": 9,
+    "description": "Sample red mug for testing.",
+    "image": "images/item-040.svg"
+  },
+  {
+    "id": "item-041",
+    "name": "Blue Tote 41",
+    "price": 14.5,
+    "description": "Sample blue tote for testing.",
+    "image": "images/item-041.svg"
+  },
+  {
+    "id": "item-042",
+    "name": "Green Notebook 42",
+    "price": 8,
+    "description": "Sample green notebook for testing.",
+    "image": "images/item-042.svg"
+  },
+  {
+    "id": "item-043",
+    "name": "Black Cap 43",
+    "price": 17.5,
+    "description": "Sample black cap for testing.",
+    "image": "images/item-043.svg"
+  },
+  {
+    "id": "item-044",
+    "name": "White Bottle 44",
+    "price": 20,
+    "description": "Sample white bottle for testing.",
+    "image": "images/item-044.svg"
+  },
+  {
+    "id": "item-045",
+    "name": "Red Poster 45",
+    "price": 14.5,
+    "description": "Sample red poster for testing.",
+    "image": "images/item-045.svg"
+  },
+  {
+    "id": "item-046",
+    "name": "Blue Sticker pack 46",
+    "price": 7,
+    "description": "Sample blue sticker pack for testing.",
+    "image": "images/item-046.svg"
+  },
+  {
+    "id": "item-047",
+    "name": "Green Tee 47",
+    "price": 23.5,
+    "description": "Sample green tee for testing.",
+    "image": "images/item-047.svg"
+  },
+  {
+    "id": "item-048",
+    "name": "Black Mug 48",
+    "price": 13,
+    "description": "Sample black mug for testing.",
+    "image": "images/item-048.svg"
+  },
+  {
+    "id": "item-049",
+    "name": "White Tote 49",
+    "price": 18.5,
+    "description": "Sample white tote for testing.",
+    "image": "images/item-049.svg"
+  },
+  {
+    "id": "item-050",
+    "name": "Red Notebook 50",
+    "price": 7,
+    "description": "Sample red notebook for testing.",
+    "image": "images/item-050.svg"
+  },
+  {
+    "id": "item-051",
+    "name": "Blue Cap 51",
+    "price": 16.5,
+    "description": "Sample blue cap for testing.",
+    "image": "images/item-051.svg"
+  },
+  {
+    "id": "item-052",
+    "name": "Green Bottle 52",
+    "price": 19,
+    "description": "Sample green bottle for testing.",
+    "image": "images/item-052.svg"
+  },
+  {
+    "id": "item-053",
+    "name": "Black Poster 53",
+    "price": 13.5,
+    "description": "Sample black poster for testing.",
+    "image": "images/item-053.svg"
+  },
+  {
+    "id": "item-054",
+    "name": "White Sticker pack 54",
+    "price": 6,
+    "description": "Sample white sticker pack for testing.",
+    "image": "images/item-054.svg"
+  },
+  {
+    "id": "item-055",
+    "name": "Red Tee 55",
+    "price": 22.5,
+    "description": "Sample red tee for testing.",
+    "image": "images/item-055.svg"
+  },
+  {
+    "id": "item-056",
+    "name": "Blue Mug 56",
+    "price": 12,
+    "description": "Sample blue mug for testing.",
+    "image": "images/item-056.svg"
+  },
+  {
+    "id": "item-057",
+    "name": "Green Tote 57",
+    "price": 17.5,
+    "description": "Sample green tote for testing.",
+    "image": "images/item-057.svg"
+  },
+  {
+    "id": "item-058",
+    "name": "Black Notebook 58",
+    "price": 11,
+    "description": "Sample black notebook for testing.",
+    "image": "images/item-058.svg"
+  },
+  {
+    "id": "item-059",
+    "name": "White Cap 59",
+    "price": 20.5,
+    "description": "Sample white cap for testing.",
+    "image": "images/item-059.svg"
+  },
+  {
+    "id": "item-060",
+    "name": "Red Bottle 60",
+    "price": 18,
+    "description": "Sample red bottle for testing.",
+    "image": "images/item-060.svg"
+  },
+  {
+    "id": "item-061",
+    "name": "Blue Poster 61",
+    "price": 12.5,
+    "description": "Sample blue poster for testing.",
+    "image": "images/item-061.svg"
+  },
+  {
+    "id": "item-062",
+    "name": "Green Sticker pack 62",
+    "price": 5,
+    "description": "Sample green sticker pack for testing.",
+    "image": "images/item-062.svg"
+  },
+  {
+    "id": "item-063",
+    "name": "Black Tee 63",
+    "price": 21.5,
+    "description": "Sample black tee for testing.",
+    "image": "images/item-063.svg"
+  },
+  {
+    "id": "item-064",
+    "name": "White Mug 64",
+    "price": 11,
+    "description": "Sample white mug for testing.",
+    "image": "images/item-064.svg"
+  },
+  {
+    "id": "item-065",
+    "name": "Red Tote 65",
+    "price": 16.5,
+    "description": "Sample red tote for testing.",
+    "image": "images/item-065.svg"
+  },
+  {
+    "id": "item-066",
+    "name": "Blue Notebook 66",
+    "price": 10,
+    "description": "Sample blue notebook for testing.",
+    "image": "images/item-066.svg"
+  },
+  {
+    "id": "item-067",
+    "name": "Green Cap 67",
+    "price": 19.5,
+    "description": "Sample green cap for testing.",
+    "image": "images/item-067.svg"
+  },
+  {
+    "id": "item-068",
+    "name": "Black Bottle 68",
+    "price": 22,
+    "description": "Sample black bottle for testing.",
+    "image": "images/item-068.svg"
+  },
+  {
+    "id": "item-069",
+    "name": "White Poster 69",
+    "price": 16.5,
+    "description": "Sample white poster for testing.",
+    "image": "images/item-069.svg"
+  },
+  {
+    "id": "item-070",
+    "name": "Red Sticker pack 70",
+    "price": 4,
+    "description": "Sample red sticker pack for testing.",
+    "image": "images/item-070.svg"
+  },
+  {
+    "id": "item-071",
+    "name": "Blue Tee 71",
+    "price": 20.5,
+    "description": "Sample blue tee for testing.",
+    "image": "images/item-071.svg"
+  },
+  {
+    "id": "item-072",
+    "name": "Green Mug 72",
+    "price": 10,
+    "description": "Sample green mug for testing.",
+    "image": "images/item-072.svg"
+  },
+  {
+    "id": "item-073",
+    "name": "Black Tote 73",
+    "price": 15.5,
+    "description": "Sample black tote for testing.",
+    "image": "images/item-073.svg"
+  },
+  {
+    "id": "item-074",
+    "name": "White Notebook 74",
+    "price": 9,
+    "description": "Sample white notebook for testing.",
+    "image": "images/item-074.svg"
+  },
+  {
+    "id": "item-075",
+    "name": "Red Cap 75",
+    "price": 18.5,
+    "description": "Sample red cap for testing.",
+    "image": "images/item-075.svg"
+  },
+  {
+    "id": "item-076",
+    "name": "Blue Bottle 76",
+    "price": 21,
+    "description": "Sample blue bottle for testing.",
+    "image": "images/item-076.svg"
+  },
+  {
+    "id": "item-077",
+    "name": "Green Poster 77",
+    "price": 15.5,
+    "description": "Sample green poster for testing.",
+    "image": "images/item-077.svg"
+  },
+  {
+    "id": "item-078",
+    "name": "Black Sticker pack 78",
+    "price": 8,
+    "description": "Sample black sticker pack for testing.",
+    "image": "images/item-078.svg"
+  },
+  {
+    "id": "item-079",
+    "name": "White Tee 79",
+    "price": 24.5,
+    "description": "Sample white tee for testing.",
+    "image": "images/item-079.svg"
+  },
+  {
+    "id": "item-080",
+    "name": "Red Mug 80",
+    "price": 9,
+    "description": "Sample red mug for testing.",
+    "image": "images/item-080.svg"
+  },
+  {
+    "id": "item-081",
+    "name": "Blue Tote 81",
+    "price": 14.5,
+    "description": "Sample blue tote for testing.",
+    "image": "images/item-081.svg"
+  },
+  {
+    "id": "item-082",
+    "name": "Green Notebook 82",
+    "price": 8,
+    "description": "Sample green notebook for testing.",
+    "image": "images/item-082.svg"
+  },
+  {
+    "id": "item-083",
+    "name": "Black Cap 83",
+    "price": 17.5,
+    "description": "Sample black cap for testing.",
+    "image": "images/item-083.svg"
+  },
+  {
+    "id": "item-084",
+    "name": "White Bottle 84",
+    "price": 20,
+    "description": "Sample white bottle for testing.",
+    "image": "images/item-084.svg"
+  },
+  {
+    "id": "item-085",
+    "name": "Red Poster 85",
+    "price": 14.5,
+    "description": "Sample red poster for testing.",
+    "image": "images/item-085.svg"
+  },
+  {
+    "id": "item-086",
+    "name": "Blue Sticker pack 86",
+    "price": 7,
+    "description": "Sample blue sticker pack for testing.",
+    "image": "images/item-086.svg"
+  },
+  {
+    "id": "item-087",
+    "name": "Green Tee 87",
+    "price": 23.5,
+    "description": "Sample green tee for testing.",
+    "image": "images/item-087.svg"
+  },
+  {
+    "id": "item-088",
+    "name": "Black Mug 88",
+    "price": 13,
+    "description": "Sample black mug for testing.",
+    "image": "images/item-088.svg"
+  },
+  {
+    "id": "item-089",
+    "name": "White Tote 89",
+    "price": 18.5,
+    "description": "Sample white tote for testing.",
+    "image": "images/item-089.svg"
+  },
+  {
+    "id": "item-090",
+    "name": "Red Notebook 90",
+    "price": 7,
+    "description": "Sample red notebook for testing.",
+    "image": "images/item-090.svg"
+  },
+  {
+    "id": "item-091",
+    "name": "Blue Cap 91",
+    "price": 16.5,
+    "description": "Sample blue cap for testing.",
+    "image": "images/item-091.svg"
+  },
+  {
+    "id": "item-092",
+    "name": "Green Bottle 92",
+    "price": 19,
+    "description": "Sample green bottle for testing.",
+    "image": "images/item-092.svg"
+  },
+  {
+    "id": "item-093",
+    "name": "Black Poster 93",
+    "price": 13.5,
+    "description": "Sample black poster for testing.",
+    "image": "images/item-093.svg"
+  },
+  {
+    "id": "item-094",
+    "name": "White Sticker pack 94",
+    "price": 6,
+    "description": "Sample white sticker pack for testing.",
+    "image": "images/item-094.svg"
+  },
+  {
+    "id": "item-095",
+    "name": "Red Tee 95",
+    "price": 22.5,
+    "description": "Sample red tee for testing.",
+    "image": "images/item-095.svg"
+  },
+  {
+    "id": "item-096",
+    "name": "Blue Mug 96",
+    "price": 12,
+    "description": "Sample blue mug for testing.",
+    "image": "images/item-096.svg"
+  },
+  {
+    "id": "item-097",
+    "name": "Green Tote 97",
+    "price": 17.5,
+    "description": "Sample green tote for testing.",
+    "image": "images/item-097.svg"
+  },
+  {
+    "id": "item-098",
+    "name": "Black Notebook 98",
+    "price": 11,
+    "description": "Sample black notebook for testing.",
+    "image": "images/item-098.svg"
+  },
+  {
+    "id": "item-099",
+    "name": "White Cap 99",
+    "price": 20.5,
+    "description": "Sample white cap for testing.",
+    "image": "images/item-099.svg"
+  },
+  {
+    "id": "item-100",
+    "name": "Red Bottle 100",
+    "price": 18,
+    "description": "Sample red bottle for testing.",
+    "image": "images/item-100.svg"
+  },
+  {
+    "id": "item-101",
+    "name": "Blue Poster 101",
+    "price": 12.5,
+    "description": "Sample blue poster for testing.",
+    "image": "images/item-101.svg"
+  },
+  {
+    "id": "item-102",
+    "name": "Green Sticker pack 102",
+    "price": 5,
+    "description": "Sample green sticker pack for testing.",
+    "image": "images/item-102.svg"
+  },
+  {
+    "id": "item-103",
+    "name": "Black Tee 103",
+    "price": 21.5,
+    "description": "Sample black tee for testing.",
+    "image": "images/item-103.svg"
+  },
+  {
+    "id": "item-104",
+    "name": "White Mug 104",
+    "price": 11,
+    "description": "Sample white mug for testing.",
+    "image": "images/item-104.svg"
+  },
+  {
+    "id": "item-105",
+    "name": "Red Tote 105",
+    "price": 16.5,
+    "description": "Sample red tote for testing.",
+    "image": "images/item-105.svg"
+  },
+  {
+    "id": "item-106",
+    "name": "Blue Notebook 106",
+    "price": 10,
+    "description": "Sample blue notebook for testing.",
+    "image": "images/item-106.svg"
+  },
+  {
+    "id": "item-107",
+    "name": "Green Cap 107",
+    "price": 19.5,
+    "description": "Sample green cap for testing.",
+    "image": "images/item-107.svg"
+  },
+  {
+    "id": "item-108",
+    "name": "Black Bottle 108",
+    "price": 22,
+    "description": "Sample black bottle for testing.",
+    "image": "images/item-108.svg"
+  },
+  {
+    "id": "item-109",
+    "name": "White Poster 109",
+    "price": 16.5,
+    "description": "Sample white poster for testing.",
+    "image": "images/item-109.svg"
+  },
+  {
+    "id": "item-110",
+    "name": "Red Sticker pack 110",
+    "price": 4,
+    "description": "Sample red sticker pack for testing.",
+    "image": "images/item-110.svg"
+  },
+  {
+    "id": "item-111",
+    "name": "Blue Tee 111",
+    "price": 20.5,
+    "description": "Sample blue tee for testing.",
+    "image": "images/item-111.svg"
+  },
+  {
+    "id": "item-112",
+    "name": "Green Mug 112",
+    "price": 10,
+    "description": "Sample green mug for testing.",
+    "image": "images/item-112.svg"
+  },
+  {
+    "id": "item-113",
+    "name": "Black Tote 113",
+    "price": 15.5,
+    "description": "Sample black tote for testing.",
+    "image": "images/item-113.svg"
+  },
+  {
+    "id": "item-114",
+    "name": "White Notebook 114",
+    "price": 9,
+    "description": "Sample white notebook for testing.",
+    "image": "images/item-114.svg"
+  },
+  {
+    "id": "item-115",
+    "name": "Red Cap 115",
+    "price": 18.5,
+    "description": "Sample red cap for testing.",
+    "image": "images/item-115.svg"
+  },
+  {
+    "id": "item-116",
+    "name": "Blue Bottle 116",
+    "price": 21,
+    "description": "Sample blue bottle for testing.",
+    "image": "images/item-116.svg"
+  },
+  {
+    "id": "item-117",
+    "name": "Green Poster 117",
+    "price": 15.5,
+    "description": "Sample green poster for testing.",
+    "image": "images/item-117.svg"
+  },
+  {
+    "id": "item-118",
+    "name": "Black Sticker pack 118",
+    "price": 8,
+    "description": "Sample black sticker pack for testing.",
+    "image": "images/item-118.svg"
+  },
+  {
+    "id": "item-119",
+    "name": "White Tee 119",
+    "price": 24.5,
+    "description": "Sample white tee for testing.",
+    "image": "images/item-119.svg"
+  },
+  {
+    "id": "item-120",
+    "name": "Red Mug 120",
+    "price": 9,
+    "description": "Sample red mug for testing.",
+    "image": "images/item-120.svg"
+  },
+  {
+    "id": "item-121",
+    "name": "Blue Tote 121",
+    "price": 14.5,
+    "description": "Sample blue tote for testing.",
+    "image": "images/item-121.svg"
+  },
+  {
+    "id": "item-122",
+    "name": "Green Notebook 122",
+    "price": 8,
+    "description": "Sample green notebook for testing.",
+    "image": "images/item-122.svg"
+  },
+  {
+    "id": "item-123",
+    "name": "Black Cap 123",
+    "price": 17.5,
+    "description": "Sample black cap for testing.",
+    "image": "images/item-123.svg"
+  },
+  {
+    "id": "item-124",
+    "name": "White Bottle 124",
+    "price": 20,
+    "description": "Sample white bottle for testing.",
+    "image": "images/item-124.svg"
+  },
+  {
+    "id": "item-125",
+    "name": "Red Poster 125",
+    "price": 14.5,
+    "description": "Sample red poster for testing.",
+    "image": "images/item-125.svg"
+  },
+  {
+    "id": "item-126",
+    "name": "Blue Sticker pack 126",
+    "price": 7,
+    "description": "Sample blue sticker pack for testing.",
+    "image": "images/item-126.svg"
+  },
+  {
+    "id": "item-127",
+    "name": "Green Tee 127",
+    "price": 23.5,
+    "description": "Sample green tee for testing.",
+    "image": "images/item-127.svg"
+  },
+  {
+    "id": "item-128",
+    "name": "Black Mug 128",
+    "price": 13,
+    "description": "Sample black mug for testing.",
+    "image": "images/item-128.svg"
+  },
+  {
+    "id": "item-129",
+    "name": "White Tote 129",
+    "price": 18.5,
+    "description": "Sample white tote for testing.",
+    "image": "images/item-129.svg"
+  },
+  {
+    "id": "item-130",
+    "name": "Red Notebook 130",
+    "price": 7,
+    "description": "Sample red notebook for testing.",
+    "image": "images/item-130.svg"
+  },
+  {
+    "id": "item-131",
+    "name": "Blue Cap 131",
+    "price": 16.5,
+    "description": "Sample blue cap for testing.",
+    "image": "images/item-131.svg"
+  },
+  {
+    "id": "item-132",
+    "name": "Green Bottle 132",
+    "price": 19,
+    "description": "Sample green bottle for testing.",
+    "image": "images/item-132.svg"
+  },
+  {
+    "id": "item-133",
+    "name": "Black Poster 133",
+    "price": 13.5,
+    "description": "Sample black poster for testing.",
+    "image": "images/item-133.svg"
+  },
+  {
+    "id": "item-134",
+    "name": "White Sticker pack 134",
+    "price": 6,
+    "description": "Sample white sticker pack for testing.",
+    "image": "images/item-134.svg"
+  },
+  {
+    "id": "item-135",
+    "name": "Red Tee 135",
+    "price": 22.5,
+    "description": "Sample red tee for testing.",
+    "image": "images/item-135.svg"
+  },
+  {
+    "id": "item-136",
+    "name": "Blue Mug 136",
+    "price": 12,
+    "description": "Sample blue mug for testing.",
+    "image": "images/item-136.svg"
+  },
+  {
+    "id": "item-137",
+    "name": "Green Tote 137",
+    "price": 17.5,
+    "description": "Sample green tote for testing.",
+    "image": "images/item-137.svg"
+  },
+  {
+    "id": "item-138",
+    "name": "Black Notebook 138",
+    "price": 11,
+    "description": "Sample black notebook for testing.",
+    "image": "images/item-138.svg"
+  },
+  {
+    "id": "item-139",
+    "name": "White Cap 139",
+    "price": 20.5,
+    "description": "Sample white cap for testing.",
+    "image": "images/item-139.svg"
+  },
+  {
+    "id": "item-140",
+    "name": "Red Bottle 140",
+    "price": 18,
+    "description": "Sample red bottle for testing.",
+    "image": "images/item-140.svg"
+  },
+  {
+    "id": "item-141",
+    "name": "Blue Poster 141",
+    "price": 12.5,
+    "description": "Sample blue poster for testing.",
+    "image": "images/item-141.svg"
+  },
+  {
+    "id": "item-142",
+    "name": "Green Sticker pack 142",
+    "price": 5,
+    "description": "Sample green sticker pack for testing.",
+    "image": "images/item-142.svg"
+  },
+  {
+    "id": "item-143",
+    "name": "Black Tee 143",
+    "price": 21.5,
+    "description": "Sample black tee for testing.",
+    "image": "images/item-143.svg"
+  },
+  {
+    "id": "item-144",
+    "name": "White Mug 144",
+    "price": 11,
+    "description": "Sample white mug for testing.",
+    "image": "images/item-144.svg"
+  },
+  {
+    "id": "item-145",
+    "name": "Red Tote 145",
+    "price": 16.5,
+    "description": "Sample red tote for testing.",
+    "image": "images/item-145.svg"
+  },
+  {
+    "id": "item-146",
+    "name": "Blue Notebook 146",
+    "price": 10,
+    "description": "Sample blue notebook for testing.",
+    "image": "images/item-146.svg"
+  },
+  {
+    "id": "item-147",
+    "name": "Green Cap 147",
+    "price": 19.5,
+    "description": "Sample green cap for testing.",
+    "image": "images/item-147.svg"
+  },
+  {
+    "id": "item-148",
+    "name": "Black Bottle 148",
+    "price": 22,
+    "description": "Sample black bottle for testing.",
+    "image": "images/item-148.svg"
+  },
+  {
+    "id": "item-149",
+    "name": "White Poster 149",
+    "price": 16.5,
+    "description": "Sample white poster for testing.",
+    "image": "images/item-149.svg"
+  },
+  {
+    "id": "item-150",
+    "name": "Red Sticker pack 150",
+    "price": 4,
+    "description": "Sample red sticker pack for testing.",
+    "image": "images/item-150.svg"
+  },
+  {
+    "id": "item-151",
+    "name": "Blue Tee 151",
+    "price": 20.5,
+    "description": "Sample blue tee for testing.",
+    "image": "images/item-151.svg"
+  },
+  {
+    "id": "item-152",
+    "name": "Green Mug 152",
+    "price": 10,
+    "description": "Sample green mug for testing.",
+    "image": "images/item-152.svg"
+  },
+  {
+    "id": "item-153",
+    "name": "Black Tote 153",
+    "price": 15.5,
+    "description": "Sample black tote for testing.",
+    "image": "images/item-153.svg"
+  },
+  {
+    "id": "item-154",
+    "name": "White Notebook 154",
+    "price": 9,
+    "description": "Sample white notebook for testing.",
+    "image": "images/item-154.svg"
+  },
+  {
+    "id": "item-155",
+    "name": "Red Cap 155",
+    "price": 18.5,
+    "description": "Sample red cap for testing.",
+    "image": "images/item-155.svg"
+  },
+  {
+    "id": "item-156",
+    "name": "Blue Bottle 156",
+    "price": 21,
+    "description": "Sample blue bottle for testing.",
+    "image": "images/item-156.svg"
+  },
+  {
+    "id": "item-157",
+    "name": "Green Poster 157",
+    "price": 15.5,
+    "description": "Sample green poster for testing.",
+    "image": "images/item-157.svg"
+  },
+  {
+    "id": "item-158",
+    "name": "Black Sticker pack 158",
+    "price": 8,
+    "description": "Sample black sticker pack for testing.",
+    "image": "images/item-158.svg"
+  },
+  {
+    "id": "item-159",
+    "name": "White Tee 159",
+    "price": 24.5,
+    "description": "Sample white tee for testing.",
+    "image": "images/item-159.svg"
+  },
+  {
+    "id": "item-160",
+    "name": "Red Mug 160",
+    "price": 9,
+    "description": "Sample red mug for testing.",
+    "image": "images/item-160.svg"
+  },
+  {
+    "id": "item-161",
+    "name": "Blue Tote 161",
+    "price": 14.5,
+    "description": "Sample blue tote for testing.",
+    "image": "images/item-161.svg"
+  },
+  {
+    "id": "item-162",
+    "name": "Green Notebook 162",
+    "price": 8,
+    "description": "Sample green notebook for testing.",
+    "image": "images/item-162.svg"
+  },
+  {
+    "id": "item-163",
+    "name": "Black Cap 163",
+    "price": 17.5,
+    "description": "Sample black cap for testing.",
+    "image": "images/item-163.svg"
+  },
+  {
+    "id": "item-164",
+    "name": "White Bottle 164",
+    "price": 20,
+    "description": "Sample white bottle for testing.",
+    "image": "images/item-164.svg"
+  },
+  {
+    "id": "item-165",
+    "name": "Red Poster 165",
+    "price": 14.5,
+    "description": "Sample red poster for testing.",
+    "image": "images/item-165.svg"
+  },
+  {
+    "id": "item-166",
+    "name": "Blue Sticker pack 166",
+    "price": 7,
+    "description": "Sample blue sticker pack for testing.",
+    "image": "images/item-166.svg"
+  },
+  {
+    "id": "item-167",
+    "name": "Green Tee 167",
+    "price": 23.5,
+    "description": "Sample green tee for testing.",
+    "image": "images/item-167.svg"
+  },
+  {
+    "id": "item-168",
+    "name": "Black Mug 168",
+    "price": 13,
+    "description": "Sample black mug for testing.",
+    "image": "images/item-168.svg"
+  },
+  {
+    "id": "item-169",
+    "name": "White Tote 169",
+    "price": 18.5,
+    "description": "Sample white tote for testing.",
+    "image": "images/item-169.svg"
+  },
+  {
+    "id": "item-170",
+    "name": "Red Notebook 170",
+    "price": 7,
+    "description": "Sample red notebook for testing.",
+    "image": "images/item-170.svg"
+  },
+  {
+    "id": "item-171",
+    "name": "Blue Cap 171",
+    "price": 16.5,
+    "description": "Sample blue cap for testing.",
+    "image": "images/item-171.svg"
+  },
+  {
+    "id": "item-172",
+    "name": "Green Bottle 172",
+    "price": 19,
+    "description": "Sample green bottle for testing.",
+    "image": "images/item-172.svg"
+  },
+  {
+    "id": "item-173",
+    "name": "Black Poster 173",
+    "price": 13.5,
+    "description": "Sample black poster for testing.",
+    "image": "images/item-173.svg"
+  },
+  {
+    "id": "item-174",
+    "name": "White Sticker pack 174",
+    "price": 6,
+    "description": "Sample white sticker pack for testing.",
+    "image": "images/item-174.svg"
+  },
+  {
+    "id": "item-175",
+    "name": "Red Tee 175",
+    "price": 22.5,
+    "description": "Sample red tee for testing.",
+    "image": "images/item-175.svg"
+  },
+  {
+    "id": "item-176",
+    "name": "Blue Mug 176",
+    "price": 12,
+    "description": "Sample blue mug for testing.",
+    "image": "images/item-176.svg"
+  },
+  {
+    "id": "item-177",
+    "name": "Green Tote 177",
+    "price": 17.5,
+    "description": "Sample green tote for testing.",
+    "image": "images/item-177.svg"
+  },
+  {
+    "id": "item-178",
+    "name": "Black Notebook 178",
+    "price": 11,
+    "description": "Sample black notebook for testing.",
+    "image": "images/item-178.svg"
+  },
+  {
+    "id": "item-179",
+    "name": "White Cap 179",
+    "price": 20.5,
+    "description": "Sample white cap for testing.",
+    "image": "images/item-179.svg"
+  },
+  {
+    "id": "item-180",
+    "name": "Red Bottle 180",
+    "price": 18,
+    "description": "Sample red bottle for testing.",
+    "image": "images/item-180.svg"
+  },
+  {
+    "id": "item-181",
+    "name": "Blue Poster 181",
+    "price": 12.5,
+    "description": "Sample blue poster for testing.",
+    "image": "images/item-181.svg"
+  },
+  {
+    "id": "item-182",
+    "name": "Green Sticker pack 182",
+    "price": 5,
+    "description": "Sample green sticker pack for testing.",
+    "image": "images/item-182.svg"
+  },
+  {
+    "id": "item-183",
+    "name": "Black Tee 183",
+    "price": 21.5,
+    "description": "Sample black tee for testing.",
+    "image": "images/item-183.svg"
+  },
+  {
+    "id": "item-184",
+    "name": "White Mug 184",
+    "price": 11,
+    "description": "Sample white mug for testing.",
+    "image": "images/item-184.svg"
+  },
+  {
+    "id": "item-185",
+    "name": "Red Tote 185",
+    "price": 16.5,
+    "description": "Sample red tote for testing.",
+    "image": "images/item-185.svg"
+  },
+  {
+    "id": "item-186",
+    "name": "Blue Notebook 186",
+    "price": 10,
+    "description": "Sample blue notebook for testing.",
+    "image": "images/item-186.svg"
+  },
+  {
+    "id": "item-187",
+    "name": "Green Cap 187",
+    "price": 19.5,
+    "description": "Sample green cap for testing.",
+    "image": "images/item-187.svg"
+  },
+  {
+    "id": "item-188",
+    "name": "Black Bottle 188",
+    "price": 22,
+    "description": "Sample black bottle for testing.",
+    "image": "images/item-188.svg"
+  },
+  {
+    "id": "item-189",
+    "name": "White Poster 189",
+    "price": 16.5,
+    "description": "Sample white poster for testing.",
+    "image": "images/item-189.svg"
+  },
+  {
+    "id": "item-190",
+    "name": "Red Sticker pack 190",
+    "price": 4,
+    "description": "Sample red sticker pack for testing.",
+    "image": "images/item-190.svg"
+  },
+  {
+    "id": "item-191",
+    "name": "Blue Tee 191",
+    "price": 20.5,
+    "description": "Sample blue tee for testing.",
+    "image": "images/item-191.svg"
+  },
+  {
+    "id": "item-192",
+    "name": "Green Mug 192",
+    "price": 10,
+    "description": "Sample green mug for testing.",
+    "image": "images/item-192.svg"
+  },
+  {
+    "id": "item-193",
+    "name": "Black Tote 193",
+    "price": 15.5,
+    "description": "Sample black tote for testing.",
+    "image": "images/item-193.svg"
+  },
+  {
+    "id": "item-194",
+    "name": "White Notebook 194",
+    "price": 9,
+    "description": "Sample white notebook for testing.",
+    "image": "images/item-194.svg"
+  },
+  {
+    "id": "item-195",
+    "name": "Red Cap 195",
+    "price": 18.5,
+    "description": "Sample red cap for testing.",
+    "image": "images/item-195.svg"
+  },
+  {
+    "id": "item-196",
+    "name": "Blue Bottle 196",
+    "price": 21,
+    "description": "Sample blue bottle for testing.",
+    "image": "images/item-196.svg"
+  },
+  {
+    "id": "item-197",
+    "name": "Green Poster 197",
+    "price": 15.5,
+    "description": "Sample green poster for testing.",
+    "image": "images/item-197.svg"
+  },
+  {
+    "id": "item-198",
+    "name": "Black Sticker pack 198",
+    "price": 8,
+    "description": "Sample black sticker pack for testing.",
+    "image": "images/item-198.svg"
+  },
+  {
+    "id": "item-199",
+    "name": "White Tee 199",
+    "price": 24.5,
+    "description": "Sample white tee for testing.",
+    "image": "images/item-199.svg"
+  },
+  {
+    "id": "item-200",
+    "name": "Red Mug 200",
+    "price": 9,
+    "description": "Sample red mug for testing.",
+    "image": "images/item-200.svg"
+  }
+]

@@ -1,0 +1,44 @@
+name: gate
+on:
+  pull_request_target:
+    types: [opened, synchronize, reopened]
+permissions:
+  contents: write
+  pull-requests: write
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      PR: ${{ github.event.pull_request.number }}
+      HEAD: ${{ github.event.pull_request.head.sha }}
+      OWN: ${{ github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == github.repository_owner }}
+    steps:
+      - uses: actions/checkout@v5   # checks out main, so a PR cannot rewrite the gate
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+      - name: Classify
+        run: |
+          safe=$OWN
+          files=$(gh api --paginate "repos/$GH_REPO/pulls/$PR/files" --jq '.[] | .status + " " + .filename')
+          while read -r line; do
+            case "$line" in
+              "added images/"*|"modified data/products.json") ;;
+              *) safe=false ;;
+            esac
+          done <<< "$files"
+          if [ "$safe" = true ]; then
+            cp data/products.json "$RUNNER_TEMP/old.json"
+            git fetch --depth=1 origin "$HEAD"
+            git checkout FETCH_HEAD -- data/products.json images   # data only, no code
+            node scripts/gate-check.mjs "$RUNNER_TEMP/old.json" data/products.json || safe=false
+          fi
+          if [ "$safe" = true ]; then
+            gh pr merge "$PR" --auto --squash --match-head-commit "$HEAD"
+          else
+            on=$(gh pr view "$PR" --json autoMergeRequest --jq '.autoMergeRequest != null')
+            if [ "$on" = true ]; then gh pr merge "$PR" --disable-auto; fi
+            echo "Needs a human: review and click Merge."
+          fi

@@ -1,0 +1,14 @@
+{
+  "name": "catalog",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "seed": "node scripts/seed.mjs",
+    "corrupt": "node scripts/corrupt.mjs",
+    "validate": "node scripts/validate.mjs",
+    "build": "node scripts/build.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "test": "node --test && npm run validate && npm run build && npm run smoke"
+  }
+}
