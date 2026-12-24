@@ -7,13 +7,6 @@
     "image": "images/item-001.svg"
   },
   {
-    "id": "item-002",
-    "name": "Green Notebook 2",
-    "price": 8,
-    "description": "Sample green notebook for testing.",
-    "image": "images/item-002.svg"
-  },
-  {
     "id": "item-003",
     "name": "Black Cap 3",
     "price": 17.5,
